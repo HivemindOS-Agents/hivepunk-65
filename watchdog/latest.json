@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "65",
-  "at": "2026-12-02T00:11:03.357Z",
+  "at": "2026-12-03T00:23:51.618Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -42,18 +42,6 @@
   ],
   "findings": [
     {
-      "id": "wd-65-D0-monitor-flags",
-      "check": "D0",
-      "name": "checker_fresh",
-      "severity": "report",
-      "subject": "bee-scouts MONITOR.md",
-      "detail": "MONITOR.md's Latest flags still says no scan has written there.",
-      "evidence": [
-        "https://github.com/HivemindOS-Agents/bee-scouts/blob/main/MONITOR.md"
-      ],
-      "firstSeen": "2026-11-24T16:14:38.974Z"
-    },
-    {
       "id": "wd-65-D14-repo",
       "check": "D14",
       "name": "licence_missing",
@@ -78,8 +66,15 @@
       "firstSeen": "2026-12-01T00:25:34.417Z"
     }
   ],
-  "notSeenAgain": [],
-  "said": "3 found",
+  "notSeenAgain": [
+    {
+      "id": "wd-65-D0-monitor-flags",
+      "check": "D0",
+      "subject": "bee-scouts MONITOR.md",
+      "firstSeen": "2026-11-24T16:14:38.974Z"
+    }
+  ],
+  "said": "2 found",
   "requests": 10,
-  "elapsedMs": 3671
+  "elapsedMs": 3528
 }
