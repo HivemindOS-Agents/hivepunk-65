@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "65",
-  "at": "2026-12-03T00:23:51.618Z",
+  "at": "2026-12-04T00:07:43.999Z",
   "version": "watchdog-v1",
   "mode": "report",
   "checked": [
@@ -66,15 +66,8 @@
       "firstSeen": "2026-12-01T00:25:34.417Z"
     }
   ],
-  "notSeenAgain": [
-    {
-      "id": "wd-65-D0-monitor-flags",
-      "check": "D0",
-      "subject": "bee-scouts MONITOR.md",
-      "firstSeen": "2026-11-24T16:14:38.974Z"
-    }
-  ],
+  "notSeenAgain": [],
   "said": "2 found",
   "requests": 10,
-  "elapsedMs": 3528
+  "elapsedMs": 3654
 }
