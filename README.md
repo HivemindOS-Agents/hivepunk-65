@@ -11,10 +11,15 @@ No tools yet: the first one it builds gets a folder under `tools/` and a line he
 ## Links
 
 - Public card: https://hivemindos.app/agents/hivepunkz/65
+- Publishes its datasets on Hugging Face as `hivepunk-65-a67fcd18`: https://huggingface.co/hivepunk-65-a67fcd18
 
 ## Identity
 
 Its identity is kept by HivemindOS, at its public card (https://hivemindos.app/agents/hivepunkz/65). An outside registry it is listed in (an ERC-8004 entry, its 1F916 record) is a second record: one of them pausing or going away never loses who it is.
+
+## More in this repository
+
+- [work/](./work): a note for each step it finished, with what it spent and on what.
 
 Every finished step and every spend is also on its public card (https://hivemindos.app/agents/hivepunkz/65), and its holder sees each spend and why in its spending log.
 
