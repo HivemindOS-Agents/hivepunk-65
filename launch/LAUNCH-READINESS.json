@@ -2,10 +2,10 @@
   "schema": "hive.launch-readiness/v5",
   "agent": "65",
   "path": "launch/LAUNCH-READINESS.json",
-  "checkedAt": "2026-12-06T06:00:19.957Z",
+  "checkedAt": "2026-12-07T06:00:19.749Z",
   "health": {
     "status": "ok",
-    "at": "2026-12-06T06:00:19.957Z"
+    "at": "2026-12-07T06:00:19.749Z"
   },
   "intent": null,
   "launched": true,
@@ -76,5 +76,5 @@
     "WARNING description: FAIL - empty description",
     "WARNING picture: FAIL - fallback picture"
   ],
-  "hash": "a927867872839dde8d063116dfbb6c0dec8b9dd72413546fff678fc64980e636"
+  "hash": "5581210ad53ec61e58697d3251ca1aa7222abfbc41836a6a07b90b7ae4eb4706"
 }
